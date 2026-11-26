@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<peliculas>
+    <pelicula>
+        <titulo>El Padrino</titulo>
+        <director>Francis Ford Coppola</director>
+        <genero>Drama</genero>
+        <anio>1972</anio>
+        <duracion>175</duracion>
+        <formato>Blu-ray</formato>
+        <estado>Edición coleccionista</estado>
+        <sinopsis>Un patriarca mafioso cede su imperio a su hijo.</sinopsis>
+    </pelicula>
+    <pelicula>
+        <titulo>La lista de Schindler</titulo>
+        <director>Steven Spielberg</director>
+        <genero>Drama histórico</genero>
+        <anio>1993</anio>
+        <duracion>195</duracion>
+        <formato>DVD</formato>
+        <estado>Nuevo</estado>
+        <sinopsis>Un empresario salva a cientos de judíos.</sinopsis>
+    </pelicula>
+    <pelicula>
+        <titulo>Pulp Fiction</titulo>
+        <director>Quentin Tarantino</director>
+        <genero>Crimen</genero>
+        <anio>1994</anio>
+        <duracion>154</duracion>
+        <formato>Blu-ray</formato>
+        <estado>Usado</estado>
+        <sinopsis>Varias historias de criminales se cruzan.</sinopsis>
+    </pelicula>
+    <pelicula>
+        <titulo>El caballero oscuro</titulo>
+        <director>Christopher Nolan</director>
+        <genero>Acción</genero>
+        <anio>2008</anio>
+        <duracion>152</duracion>
+        <formato>4K</formato>
+        <estado>Nuevo</estado>
+        <sinopsis>Batman se enfrenta al Joker.</sinopsis>
+    </pelicula>
+    <pelicula>
+        <titulo>Origen</titulo>
+        <director>Christopher Nolan</director>
+        <genero>Ciencia ficción</genero>
+        <anio>2010</anio>
+        <duracion>148</duracion>
+        <formato>Blu-ray</formato>
+        <estado>Nuevo</estado>
+        <sinopsis>Un ladrón roba ideas entrando en los sueños.</sinopsis>
+    </pelicula>
+    <pelicula>
+        <titulo>Matrix</titulo>
+        <director>Lana Wachowski</director>
+        <genero>Ciencia ficción</genero>
+        <anio>1999</anio>
+        <duracion>136</duracion>
+        <formato>4K</formato>
+        <estado>Nuevo</estado>
+        <sinopsis>Un hacker descubre que el mundo es una simulación.</sinopsis>
+    </pelicula>
+    <pelicula>
+        <titulo>Gladiator</titulo>
+        <director>Ridley Scott</director>
+        <genero>Acción</genero>
+        <anio>2000</anio>
+        <duracion>155</duracion>
+        <formato>DVD</formato>
+        <estado>Usado</estado>
+        <sinopsis>Un general romano traicionado busca venganza.</sinopsis>
+    </pelicula>
+    <pelicula>
+        <titulo>Titanic</titulo>
+        <director>James Cameron</director>
+        <genero>Romance</genero>
+        <anio>1997</anio>
+        <duracion>195</duracion>
+        <formato>Blu-ray</formato>
+        <estado>Edición coleccionista</estado>
+        <sinopsis>Dos jóvenes se enamoran en el viaje del Titanic.</sinopsis>
+    </pelicula>
+    <pelicula>
+        <titulo>El Padrino</titulo>
+        <director>Francis Ford Coppola</director>
+        <genero>Drama</genero>
+        <anio>1972</anio>
+        <duracion>175</duracion>
+        <formato>Blu-ray</formato>
+        <estado>Edición coleccionista</estado>
+        <sinopsis>Un patriarca mafioso cede su imperio a su hijo.</sinopsis>
+    </pelicula>
+    <pelicula>
+        <titulo>La lista de Schindler</titulo>
+        <director>Steven Spielberg</director>
+        <genero>Drama histórico</genero>
+        <anio>1993</anio>
+        <duracion>195</duracion>
+        <formato>DVD</formato>
+        <estado>Nuevo</estado>
+        <sinopsis>Un empresario salva a cientos de judíos.</sinopsis>
+    </pelicula>
+    <pelicula>
+        <titulo>Pulp Fiction</titulo>
+        <director>Quentin Tarantino</director>
+        <genero>Crimen</genero>
+        <anio>1994</anio>
+        <duracion>154</duracion>
+        <formato>Blu-ray</formato>
+        <estado>Usado</estado>
+        <sinopsis>Varias historias de criminales se cruzan.</sinopsis>
+    </pelicula>
+    <pelicula>
+        <titulo>El caballero oscuro</titulo>
+        <director>Christopher Nolan</director>
+        <genero>Acción</genero>
+        <anio>2008</anio>
+        <duracion>152</duracion>
+        <formato>4K</formato>
+        <estado>Nuevo</estado>
+        <sinopsis>Batman se enfrenta al Joker.</sinopsis>
+    </pelicula>
+    <pelicula>
+        <titulo>Origen</titulo>
+        <director>Christopher Nolan</director>
+        <genero>Ciencia ficción</genero>
+        <anio>2010</anio>
+        <duracion>148</duracion>
+        <formato>Blu-ray</formato>
+        <estado>Nuevo</estado>
+        <sinopsis>Un ladrón roba ideas entrando en los sueños.</sinopsis>
+    </pelicula>
+    <pelicula>
+        <titulo>Matrix</titulo>
+        <director>Lana Wachowski</director>
+        <genero>Ciencia ficción</genero>
+        <anio>1999</anio>
+        <duracion>136</duracion>
+        <formato>4K</formato>
+        <estado>Nuevo</estado>
+        <sinopsis>Un hacker descubre que el mundo es una simulación.</sinopsis>
+    </pelicula>
+    <pelicula>
+        <titulo>Gladiator</titulo>
+        <director>Ridley Scott</director>
+        <genero>Acción</genero>
+        <anio>2000</anio>
+        <duracion>155</duracion>
+        <formato>DVD</formato>
+        <estado>Usado</estado>
+        <sinopsis>Un general romano traicionado busca venganza.</sinopsis>
+    </pelicula>
+    <pelicula>
+        <titulo>Titanic</titulo>
+        <director>James Cameron</director>
+        <genero>Romance</genero>
+        <anio>1997</anio>
+        <duracion>195</duracion>
+        <formato>Blu-ray</formato>
+        <estado>Edición coleccionista</estado>
+        <sinopsis>Dos jóvenes se enamoran en el viaje del Titanic.</sinopsis>
+    </pelicula>
+</peliculas>

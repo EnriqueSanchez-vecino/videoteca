@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<peliculas>
+    <pelicula>
+        <titulo>Matrix</titulo>
+        <director>Lana Wachowski</director>
+        <genero>Ciencia ficción</genero>
+        <anio>1999</anio>
+        <duracion>136</duracion>
+        <formato>4K</formato>
+        <estado>Nuevo</estado>
+        <sinopsis>Un hacker descubre que el mundo es una simulación.</sinopsis>
+    </pelicula>
+    <pelicula>
+        <titulo>Gladiator</titulo>
+        <director>Ridley Scott</director>
+        <genero>Acción</genero>
+        <anio>2000</anio>
+        <duracion>155</duracion>
+        <formato>DVD</formato>
+        <estado>Usado</estado>
+        <sinopsis>Un general romano traicionado busca venganza.</sinopsis>
+    </pelicula>
+    <pelicula>
+        <titulo>Titanic</titulo>
+        <director>James Cameron</director>
+        <genero>Romance</genero>
+        <anio>1997</anio>
+        <duracion>195</duracion>
+        <formato>Blu-ray</formato>
+        <estado>Edición coleccionista</estado>
+        <sinopsis>Dos jóvenes se enamoran en el viaje del Titanic.</sinopsis>
+    </pelicula>
+</peliculas>
